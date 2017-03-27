@@ -2,11 +2,11 @@
 
 ## Input/Output
     
-    - Input: 
-        The program by default takes no input, and uses default values for matrices A and B. The dimensions of the matrices is equal to the square root of the number of processing elements being used. So an execution with "mpiexec -n numPEs CannonsAlgo.exe" uses sqrt(numPEs) as dimensions. The program can be easily altered by for custom input.
+### Input: 
+The program by default takes no input, and uses default values for matrices A and B. The dimensions of the matrices is equal to the square root of the number of processing elements being used. So an execution with "mpiexec -n numPEs CannonsAlgo.exe" uses sqrt(numPEs) as dimensions. The program can be easily altered by for custom input.
 
-    - Output: 
-        The program displays all the intermediate results, along with the final result of the matrix multiplication
+### Output: 
+The program displays all the intermediate results, along with the final result of the matrix multiplication
 
 
 ## MPI Usage
